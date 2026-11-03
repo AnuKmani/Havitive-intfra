@@ -80,12 +80,12 @@ export default function ProjectPopup({ project, children, className, style, aria
             .pp-overlay{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.7);display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:20px}
             .pp-box{position:relative;background:#05202f;color:#c5d0d8;border-radius:20px;padding:40px;width:100%;max-width:1250px;margin:auto}
             .pp-close{position:absolute;top:12px;right:16px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#05202f;font-size:24px;line-height:1;cursor:pointer}
-            .pp-img{width:100%;max-width:608px;height:auto;max-height:342px;object-fit:cover;border-radius:20px;display:block}
+            .pp-img{width:100%;height:auto;max-height:70vh;object-fit:contain;border-radius:20px;display:block;margin:0 auto;background:#031722}
             .pp-thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
             .pp-thumbs button{padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:none;cursor:pointer;opacity:.65;width:96px;height:64px}
             .pp-thumbs button.on{border-color:#fff;opacity:1}
             .pp-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
-            .pp-video{position:relative;width:100%;max-width:608px;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}
+            .pp-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}
             .pp-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
             .pp-thumbs .pp-play{width:auto;padding:0 16px;height:64px;background:#fff;color:#05202f;font-weight:700;opacity:.9}
             .pp-thumbs .pp-play.on{border-color:#ffd24a;opacity:1}
