@@ -361,14 +361,14 @@
             if (opt.sliderTab) {
                 swiper.on("slideChange", function () {
                     var activeIndex = swiper.realIndex;
-                    var $activeThumb = $thumbs.eq(activeIndex);
+                    var $activeThumb = $thumbs.eq(activeIndex % $thumbs.length);
     
                     $activeThumb.addClass("active").siblings().removeClass("active");
                     linePos($activeThumb, $container);
                 });
     
                 var initialSlideIndex = swiper.activeIndex;
-                var $initialThumb = $thumbs.eq(initialSlideIndex);
+                var $initialThumb = $thumbs.eq(initialSlideIndex % $thumbs.length);
                 $initialThumb.addClass("active").siblings().removeClass("active");
                 linePos($initialThumb, $container);
             }

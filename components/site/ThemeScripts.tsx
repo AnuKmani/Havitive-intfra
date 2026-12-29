@@ -11,7 +11,7 @@ const SCRIPTS = [
   "/frontend/assets/js/bootstrap.min.js",
   "/frontend/assets/js/jquery.magnific-popup.min.js",
   "/frontend/assets/js/jquery.counterup.min.js",
-  "/frontend/assets/js/main.v2.js",
+  "/frontend/assets/js/main.v2.js?v=3",
   "/js/site.js",
 ];
 

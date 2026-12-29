@@ -6,7 +6,8 @@ const SUPABASE = (process.env.NEXT_PUBLIC_SUPABASE_URL || "https://shybzcfybjhpn
 // 'unsafe-inline' for scripts is required by statically generated Next.js pages (no per-request nonce).
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  // 'unsafe-eval' only in development: React needs it there for debugging, never in production.
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
   `img-src 'self' data: blob: https: ${SUPABASE}`,
