@@ -176,3 +176,11 @@
 .hs-dark-btn.th-btn.style-border.th-btn-icon:after { filter: none; }
 .hs-dark-btn.th-btn.style-border:hover { background: #052132; color: #fff; }
 .hs-dark-btn.th-btn.style-border.th-btn-icon:hover:after { filter: brightness(0) invert(1); }
+
+
+/* Home banner: the theme's 50% black layer hid the photos. Only a light shade stays behind the text; the text shadow keeps it readable. */
+.hero-1 .hero-slider1 .hero-inner .th-hero-bg:after {
+  background: linear-gradient(90deg, rgba(5, 33, 50, 0.38) 0%, rgba(5, 33, 50, 0.15) 45%, rgba(5, 33, 50, 0) 70%);
+}
+.hero-1 .hero-title, .hero-1 .hero-text { text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.55); }
+.hero-1 .hero-text { font-weight: 500; text-shadow: 0 0 3px rgba(0, 0, 0, 0.85), 0 1px 8px rgba(0, 0, 0, 0.75), 0 0 20px rgba(0, 0, 0, 0.6); }
