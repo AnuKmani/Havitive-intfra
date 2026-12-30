@@ -11,6 +11,8 @@ export default function Hero({ banners, videoUrl }: { banners: HomeBanner[]; vid
             <div className="swiper-slide" key={b.id}>
               <div className="hero-inner" data-mask-src="/frontend/assets/img/hero/hero_1_bg_mask.png">
                 <div className="th-hero-bg" data-bg-src={media(b.home_images)} role="img" aria-label={b.home_images_alt || b.heading || "Havitive project"}></div>
+                {/* Phones: the photo sits above the text (custom.css). Same file as the background, so nothing extra to download. */}
+                {b.home_images && <img className="hero-photo" src={media(b.home_images)} alt={b.home_images_alt || b.heading || "Havitive project"} loading="lazy" />}
                 <div className="hero-big-text" aria-hidden="true">HAVITIVE</div>
                 <div className="container">
                   <div className="row align-items-center">
